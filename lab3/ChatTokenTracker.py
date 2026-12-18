@@ -11,9 +11,7 @@ from dataclasses import dataclass, field, asdict
 from datetime import datetime
 from pathlib import Path
 
-# ---------------------------------------------------------------------------
-# 0. LOAD SECRETS FROM .env  (keeps the API key out of code and out of git)
-# ---------------------------------------------------------------------------
+
 def load_env_file(path: str | Path | None = None) -> bool:
     """Load KEY=VALUE lines from a .env file into os.environ.
 
@@ -82,9 +80,7 @@ def calculate_cost(model: str, input_tokens: int, output_tokens: int,
             "total_cost": input_cost + output_cost}
 
 
-# ---------------------------------------------------------------------------
-# 2. DATA STRUCTURES FOR TRACKING
-# ---------------------------------------------------------------------------
+
 @dataclass
 class UsageRecord:
     """Token usage and cost of a single API request."""
