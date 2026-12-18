@@ -1,0 +1,5 @@
+request_id,timestamp,model,prompt_preview,input_tokens,output_tokens,cached_tokens,reasoning_tokens,total_tokens,input_cost,output_cost,total_cost,latency_sec,mock
+1,2026-12-18T22:06:52,gpt-5.4-mini,What is an API? Explain in two sentences.,28,45,0,0,73,2.1e-05,0.0002025,0.0002235,2.527,False
+2,2026-12-18T22:07:51,gpt-5.4-mini,Give me one real example of an API.,89,30,0,0,119,6.675e-05,0.000135,0.00020175,1.388,False
+3,2026-12-18T22:08:30,gpt-5.4-mini,Summarise everything in one line.,134,37,0,0,171,0.0001005,0.0001665,0.000267,1.568,False
+4,2026-12-18T22:09:29,gpt-5.4-mini,exit.,180,3,0,0,183,0.000135,1.35e-05,0.0001485,1.19,False

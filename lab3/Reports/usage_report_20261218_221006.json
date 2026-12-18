@@ -1,0 +1,127 @@
+{
+  "generated_at": "2026-12-18T22:10:06",
+  "pricing_usd_per_1m_tokens": {
+    "gpt-5.5": {
+      "input": 5.0,
+      "cached_input": 0.5,
+      "output": 30.0
+    },
+    "gpt-5.4": {
+      "input": 2.5,
+      "cached_input": 0.25,
+      "output": 15.0
+    },
+    "gpt-5.4-mini": {
+      "input": 0.75,
+      "cached_input": 0.075,
+      "output": 4.5
+    }
+  },
+  "summary": {
+    "requests": 4,
+    "total_input_tokens": 431,
+    "total_output_tokens": 115,
+    "total_cached_tokens": 0,
+    "total_reasoning_tokens": 0,
+    "total_tokens": 546,
+    "total_input_cost_usd": 0.00032325,
+    "total_output_cost_usd": 0.0005175,
+    "total_cost_usd": 0.00084075,
+    "avg_tokens_per_request": 136.5,
+    "avg_cost_per_request_usd": 0.00021019,
+    "output_to_input_ratio": 0.27,
+    "output_share_of_cost_pct": 61.6,
+    "avg_latency_sec": 1.67,
+    "most_expensive_request": {
+      "request_id": 3,
+      "prompt": "Summarise everything in one line.",
+      "cost_usd": 0.000267
+    },
+    "by_model": {
+      "gpt-5.4-mini": {
+        "requests": 4,
+        "input_tokens": 431,
+        "output_tokens": 115,
+        "total_cost": 0.0008407499999999999
+      }
+    },
+    "projection_1000_requests_usd": 0.2102,
+    "budget_usd": null
+  },
+  "what_if_costs_usd": {
+    "gpt-5.4-mini": 0.00084075,
+    "gpt-5.4": 0.0028025,
+    "gpt-5.5": 0.005605
+  },
+  "optimisation_tips": [
+    "Output tokens drive most of the cost: ask for shorter answers or set --max-tokens.",
+    "Prompts are long compared with answers: shorten the system prompt or trim conversation history.",
+    "Input tokens grow each turn because the whole history is resent: summarise or limit history in long chats (--history-limit)."
+  ],
+  "requests": [
+    {
+      "request_id": 1,
+      "timestamp": "2026-12-18T22:06:52",
+      "model": "gpt-5.4-mini",
+      "prompt_preview": "What is an API? Explain in two sentences.",
+      "input_tokens": 28,
+      "output_tokens": 45,
+      "cached_tokens": 0,
+      "reasoning_tokens": 0,
+      "total_tokens": 73,
+      "input_cost": 2.1e-05,
+      "output_cost": 0.0002025,
+      "total_cost": 0.0002235,
+      "latency_sec": 2.527,
+      "mock": false
+    },
+    {
+      "request_id": 2,
+      "timestamp": "2026-12-18T22:07:51",
+      "model": "gpt-5.4-mini",
+      "prompt_preview": "Give me one real example of an API.",
+      "input_tokens": 89,
+      "output_tokens": 30,
+      "cached_tokens": 0,
+      "reasoning_tokens": 0,
+      "total_tokens": 119,
+      "input_cost": 6.675e-05,
+      "output_cost": 0.000135,
+      "total_cost": 0.00020175,
+      "latency_sec": 1.388,
+      "mock": false
+    },
+    {
+      "request_id": 3,
+      "timestamp": "2026-12-18T22:08:30",
+      "model": "gpt-5.4-mini",
+      "prompt_preview": "Summarise everything in one line.",
+      "input_tokens": 134,
+      "output_tokens": 37,
+      "cached_tokens": 0,
+      "reasoning_tokens": 0,
+      "total_tokens": 171,
+      "input_cost": 0.0001005,
+      "output_cost": 0.0001665,
+      "total_cost": 0.000267,
+      "latency_sec": 1.568,
+      "mock": false
+    },
+    {
+      "request_id": 4,
+      "timestamp": "2026-12-18T22:09:29",
+      "model": "gpt-5.4-mini",
+      "prompt_preview": "exit.",
+      "input_tokens": 180,
+      "output_tokens": 3,
+      "cached_tokens": 0,
+      "reasoning_tokens": 0,
+      "total_tokens": 183,
+      "input_cost": 0.000135,
+      "output_cost": 1.35e-05,
+      "total_cost": 0.0001485,
+      "latency_sec": 1.19,
+      "mock": false
+    }
+  ]
+}
