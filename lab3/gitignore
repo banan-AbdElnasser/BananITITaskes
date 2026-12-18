@@ -1,0 +1,13 @@
+# Secrets - never commit the real API key
+.env
+.env.*
+!.env.example
+
+# Generated usage reports
+reports/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
