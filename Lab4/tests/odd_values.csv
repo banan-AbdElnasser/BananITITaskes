@@ -1,0 +1,7 @@
+student_id,name,quiz,midterm,assignment,final
+S101,Test NaN,NaN,80,80,80
+S102,Test Inf,Infinity,80,80,80
+S103,Test Negative,-5,80,80,80
+S104,Test Text,abc,80,80,80
+S105,Test Spaces, 90 ,90,90,90
+S106,Test All Missing,,,,
