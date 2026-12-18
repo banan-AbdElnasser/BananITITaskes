@@ -7,7 +7,7 @@ API_KEY = os.getenv("API_KEY")
 
 
 class Article:
-    """بتخزن بيانات خبر واحد"""
+  
     def __init__(self, title, source, author, published_at, url):
         self.title = title
         self.source = source
